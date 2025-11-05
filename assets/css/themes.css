@@ -1,0 +1,360 @@
+/**
+ * Neural Nexus - Theme Stylesheet
+ * Dark & Light Mode Support
+ */
+
+/* ===== LIGHT THEME (DEFAULT) ===== */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #e9ecef;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #868e96;
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== DARK THEME ===== */
+[data-theme="dark"] {
+    --bg-primary: #121212;
+    --bg-secondary: #1e1e1e;
+    --bg-tertiary: #2d2d2d;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    --text-muted: #888888;
+    --border-color: #333333;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    
+    /* Dark theme specific colors */
+    --neural-blue-dark: #4dabf7;
+    --neural-cyan-dark: #22d3ee;
+    --neural-purple-dark: #a78bfa;
+    --neural-pink-dark: #f472b6;
+    --neural-green-dark: #34d399;
+}
+
+/* ===== APPLY THEME VARIABLES ===== */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Cards */
+.card {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.card-body {
+    background-color: var(--bg-primary);
+}
+
+/* Navigation */
+[data-theme="dark"] .navbar-dark {
+    background: rgba(18, 18, 18, 0.95) !important;
+}
+
+/* Forms */
+[data-theme="dark"] .form-control {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .form-control:focus {
+    background-color: var(--bg-secondary);
+    border-color: var(--neural-cyan-dark);
+    color: var(--text-primary);
+    box-shadow: 0 0 0 0.2rem rgba(34, 211, 238, 0.25);
+}
+
+[data-theme="dark"] .form-select {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+/* Buttons */
+[data-theme="dark"] .btn-primary {
+    background-color: var(--neural-blue-dark);
+    border-color: var(--neural-blue-dark);
+}
+
+[data-theme="dark"] .btn-primary:hover {
+    background-color: var(--neural-cyan-dark);
+    border-color: var(--neural-cyan-dark);
+}
+
+/* Tables */
+[data-theme="dark"] .table {
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .table-light {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+/* Modals */
+[data-theme="dark"] .modal-content {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] .modal-header {
+    border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .modal-footer {
+    border-top-color: var(--border-color);
+}
+
+[data-theme="light"] .navbar-dark {
+    background: rgba(33, 37, 41, 0.95) !important;
+}
+
+/* Forms */
+.form-control {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-control:focus {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+/* Dropdowns */
+.dropdown-menu {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+.dropdown-item {
+    color: var(--text-primary);
+}
+
+.dropdown-item:hover {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+/* Modals */
+.modal-content {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+}
+
+.modal-header {
+    border-bottom-color: var(--border-color);
+}
+
+.modal-footer {
+    border-top-color: var(--border-color);
+}
+
+/* Tables */
+.table {
+    color: var(--text-primary);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > td,
+.table-striped > tbody > tr:nth-of-type(odd) > th {
+    background-color: var(--bg-secondary);
+}
+
+/* Alerts */
+.alert {
+    border-color: var(--border-color);
+}
+
+/* Pagination */
+.page-link {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.page-link:hover {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.page-item.active .page-link {
+    background: var(--gradient-primary);
+    border-color: transparent;
+}
+
+/* ===== DARK THEME SPECIFIC STYLES ===== */
+[data-theme="dark"] {
+    /* Hero section adjustments */
+    .hero-section {
+        background: var(--gradient-secondary);
+    }
+    
+    /* Section backgrounds */
+    .section-alt {
+        background-color: var(--bg-secondary);
+    }
+    
+    /* Footer */
+    .bg-dark {
+        background-color: var(--bg-secondary) !important;
+    }
+    
+    /* Text colors */
+    .text-muted {
+        color: var(--text-muted) !important;
+    }
+    
+    .text-secondary {
+        color: var(--text-secondary) !important;
+    }
+    
+    /* Shadows */
+    .shadow-sm {
+        box-shadow: 0 2px 4px var(--shadow-color);
+    }
+    
+    .shadow-md {
+        box-shadow: 0 4px 6px var(--shadow-color);
+    }
+    
+    .shadow-lg {
+        box-shadow: 0 10px 15px var(--shadow-color);
+    }
+    
+    .shadow-xl {
+        box-shadow: 0 20px 25px var(--shadow-color);
+    }
+    
+    /* Code blocks */
+    pre, code {
+        background-color: var(--bg-tertiary);
+        color: var(--text-primary);
+    }
+    
+    /* Borders */
+    .border {
+        border-color: var(--border-color) !important;
+    }
+    
+    .border-top {
+        border-top-color: var(--border-color) !important;
+    }
+    
+    .border-bottom {
+        border-bottom-color: var(--border-color) !important;
+    }
+    
+    .border-left {
+        border-left-color: var(--border-color) !important;
+    }
+    
+    .border-right {
+        border-right-color: var(--border-color) !important;
+    }
+}
+
+/* ===== THEME TOGGLE BUTTON ===== */
+.theme-toggle {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.theme-toggle:hover {
+    color: var(--neural-blue);
+    transform: rotate(15deg);
+}
+
+/* Theme icon transitions */
+.theme-icon {
+    transition: var(--transition-normal);
+}
+
+[data-theme="dark"] .theme-icon::before {
+    content: "\f185"; /* fa-sun */
+}
+
+[data-theme="light"] .theme-icon::before {
+    content: "\f186"; /* fa-moon */
+}
+
+/* ===== SMOOTH TRANSITIONS ===== */
+* {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* ===== ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* ===== SYSTEM THEME PREFERENCE ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --default-theme: dark;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --default-theme: light;
+    }
+}
+
+/* ===== CUSTOM SCROLLBAR ===== */
+/* Light theme scrollbar */
+[data-theme="light"] ::-webkit-scrollbar {
+    width: 8px;
+}
+
+[data-theme="light"] ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Dark theme scrollbar */
+[data-theme="dark"] ::-webkit-scrollbar {
+    width: 8px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: #2d2d2d;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
