@@ -4,6 +4,9 @@
  * Neural Nexus - AI & Robotics Innovation Hub
  */
 
+// Load environment variables
+require_once __DIR__ . '/env-loader.php';
+
 // Start session
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
